@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>ANK Group du lịch</title>
+<meta name="description" content="Combo khách sạn 3–4 sao kèm vé, tour trọn gói trong nước và nước ngoài, phòng khách sạn 5 sao, vé máy bay và dịch vụ visa. Hotline, Zalo 0868.930.396.">
+<meta property="og:type" content="website"><meta property="og:title" content="ANK Group – Combo, tour, vé máy bay, visa"><meta property="og:description" content="Combo khách sạn 3–4 sao kèm vé, tour trọn gói trong nước và nước ngoài, phòng khách sạn 5 sao, vé máy bay và dịch vụ visa. Hotline, Zalo 0868.930.396."><meta property="og:url" content="https://ankgroup.github.io/du-lich/"><meta property="og:image" content="https://ankgroup.github.io/du-lich/img/x-pq1.jpg">
+<meta name="theme-color" content="#0d3d63">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--soft:#e9f7f6;--card:#fff;--ink:#12303f;--mut:#526b78;--line:#d3e3e6;--navy:#115387;--fill:#115387;--price:#b84f00;--go:#ed7c02;--r:14px}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0b1c29;--soft:#112a3b;--card:#12293a;--ink:#e8f1f5;--mut:#a3b8c4;--line:#254257;--navy:#8cc4ee;--fill:#1c679f;--price:#ffa64d}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0b1c29;--soft:#112a3b;--card:#12293a;--ink:#e8f1f5;--mut:#a3b8c4;--line:#254257;--navy:#8cc4ee;--fill:#1c679f;--price:#ffa64d}
+*{box-sizing:border-box}
+html{scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 'Be Vietnam Pro',system-ui,sans-serif;padding-bottom:env(safe-area-inset-bottom)}
+h1,h2,h3{font-family:'Bricolage Grotesque','Be Vietnam Pro',system-ui,sans-serif;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(26px,3.2vw,36px)}h3{font-size:19px;line-height:1.3}
+p{margin:0}a{color:var(--navy)}img{display:block;max-width:100%}
+button,select,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+.w{max-width:1240px;margin:auto;padding-inline:clamp(16px,3vw,32px)}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{display:flex;background:#fff;border-radius:8px;padding:3px 6px}.logo img{height:42px;width:auto}
+nav{display:flex;gap:4px;margin-left:auto}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;text-decoration:none;color:var(--ink);font-weight:500}
+nav a:hover{background:var(--soft)}nav a[aria-current]{color:var(--navy);background:var(--soft);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:8px 20px;border-radius:11px;border:1px solid transparent;background:var(--fill);color:#fff;font-weight:600;text-decoration:none;cursor:pointer;text-align:center}
+.btn:hover{filter:brightness(1.1)}.btn.o{background:var(--go);color:#201000}.btn.g{background:transparent;border-color:var(--line);color:var(--navy)}
+.hero{position:relative;color:#fff;background:#12303f;isolation:isolate}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;z-index:-1}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#062034d6 0,#0620348c 48%,#06203400 80%)}
+.hero .w{min-height:min(500px,58vh);display:flex;flex-direction:column;justify-content:flex-start;gap:12px;padding-block:64px 76px}
+.hero h1{max-width:17em}.hero p{max-width:36em;font-size:17px}
+.sl{position:relative;color:#fff;background:#0b2c40;isolation:isolate;overflow:hidden;display:grid}
+.sl>div{grid-area:1/1;visibility:hidden;opacity:0;transition:opacity .8s,visibility .8s;position:relative;display:grid;isolation:isolate}.sl>div.on{visibility:visible;opacity:1}
+.sl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}.sl>div::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#05202fe0 0,#05202f99 45%,#05202f1f 80%),linear-gradient(0deg,#05202f99,transparent 40%)}
+.sl .w{width:100%;min-height:min(600px,72vh);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:14px;padding-block:56px 130px}
+.sl h1,.sl h2{font-size:clamp(34px,5.4vw,62px);max-width:13em}.sl p{max-width:34em;font-size:17px}.sl .big{font:700 clamp(30px,4vw,46px)/1 'Bricolage Grotesque',sans-serif;color:#ffc46b}.sl .big small{font:500 16px 'Be Vietnam Pro',sans-serif;color:#fff}
+.dots{position:absolute;z-index:2;right:max(16px,calc((100vw - 1176px)/2));bottom:92px;display:flex}.dots button{width:44px;height:44px;border:0;background:none;cursor:pointer;display:grid;place-items:center}.dots button::before{content:"";width:11px;height:11px;border-radius:50%;border:2px solid #fff}.dots button[aria-current]::before{background:#fff}
+.six{position:relative;z-index:3;margin-top:-72px;display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.six a{position:relative;aspect-ratio:1/1.08;border-radius:var(--r);overflow:hidden;color:#fff;text-decoration:none;display:flex;align-items:flex-end;isolation:isolate;background:#115387;box-shadow:0 8px 22px #0b2a3c33}.six img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1;transition:transform .5s}.six a:hover img{transform:scale(1.06)}
+.six span{width:100%;padding:52px 12px 11px;background:linear-gradient(transparent,#041a2be0);font-size:13px;line-height:1.35}.six b{display:block;font:600 18px/1.2 'Bricolage Grotesque',sans-serif}
+.mb{display:none}.pics.g3{grid-template-columns:repeat(3,1fr)}.pics.g4{grid-template-columns:repeat(4,1fr)}.nat{display:grid;grid-template-columns:repeat(5,1fr);grid-auto-rows:168px;gap:12px}.nat .area:nth-child(1),.nat .area:nth-child(8){grid-column:span 2}.nat .area b{font-size:19px}
+.fact{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}.fact li{background:var(--soft);border-radius:9px;padding:7px 13px;font-size:15px}
+.dep{display:grid;grid-template-columns:1fr auto auto;gap:4px 16px;align-items:center;padding:11px 2px;border-bottom:1px solid var(--line)}.dep .btn{min-height:44px;padding:6px 14px}.dep .s{grid-column:1/-1}.sold{color:var(--price);font-size:14px;font-weight:600}
+.hotf{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.hotf article{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}.hotf img{width:100%;aspect-ratio:16/10;object-fit:cover}.hotf article>div{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}.hotf .btn{margin-top:auto}.hotf ul{margin:4px 0 8px;padding:0;list-style:none;font-size:14px}.hotf li{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px solid var(--line)}
+.visa{background:#0d3d63;color:#fff;border-radius:20px;overflow:hidden;display:grid;grid-template-columns:1.1fr 1fr;align-items:stretch}.visa>div{padding:clamp(24px,4vw,48px);display:grid;gap:16px;align-content:center;justify-items:start}.visa img{width:100%;height:100%;min-height:260px;object-fit:cover}.visa ul{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}.visa li{border:1px solid #ffffff66;border-radius:20px;padding:5px 14px;font-size:15px}
+.step{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:0;padding:0;list-style:none;counter-reset:a}.step li{counter-increment:a;display:grid;gap:6px;align-content:start}.step li::before{content:counter(a);font:700 40px/1 'Bricolage Grotesque',sans-serif;color:var(--price)}
+.find{position:relative;margin-top:-44px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;display:grid;grid-template-columns:1fr 1fr auto;gap:14px;align-items:end;box-shadow:0 10px 30px #0b2a3c1f}
+label{display:grid;gap:5px;font-size:14px;font-weight:500;color:var(--mut);min-width:0}
+select,input,textarea{width:100%;min-width:0;min-height:46px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font-size:16px;font-weight:400}
+section{padding-block:clamp(36px,5vw,60px) 0}main{padding-bottom:72px;min-height:70vh}
+.hd{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:end;justify-content:space-between;margin-bottom:22px}.hd p{color:var(--mut);max-width:44em}.hd>div{display:grid;gap:8px}
+.areas{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;gap:14px}
+.area{position:relative;border-radius:var(--r);overflow:hidden;color:#fff;text-decoration:none;display:flex;align-items:flex-end;background:#115387;isolation:isolate}
+.area.big{grid-column:span 2;grid-row:span 2}.area.wide{grid-column:span 2}
+.area img,.area svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1;transition:transform .5s}
+.area:hover img,.area:hover svg{transform:scale(1.04)}
+.area span{padding:44px 16px 14px;width:100%;background:linear-gradient(transparent,#041a2bd0);font-size:14px;line-height:1.4}
+.area b{display:block;font:600 21px/1.2 'Bricolage Grotesque',sans-serif}
+.pics{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:20px}
+.pic{text-decoration:none;color:inherit;display:grid;gap:4px;align-content:start}
+.pic img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);margin-bottom:8px}
+.pic:hover h3,.row:hover h3{text-decoration:underline;text-underline-offset:3px}
+.cap{position:relative}.cap small{position:absolute;left:10px;bottom:18px;background:#041a2bb8;color:#fff;border-radius:6px;padding:2px 8px;font-size:12px}
+.s{color:var(--mut);font-size:14px}.pr{color:var(--price);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.list{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:1fr auto;gap:4px 20px;align-items:center;padding:15px 4px;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+.row .pr{text-align:right;font-size:18px}.row .pr small{display:block;font-size:13px;font-weight:400;color:var(--mut)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.chip{min-height:44px;padding:6px 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:500;text-align:left}
+.chip[aria-pressed=true]{background:var(--fill);border-color:var(--fill);color:#fff}
+.bar{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px}
+.fl{display:grid;grid-template-columns:92px 1.5fr 1.5fr 1fr auto auto;gap:6px 22px;align-items:center;padding:14px 4px;border-bottom:1px solid var(--line)}
+.fl .btn{min-height:44px}.fl .d{font-weight:600;line-height:1.3}.fl .pr{text-align:right;font-size:18px}.leg b{font-variant-numeric:tabular-nums}
+.band{background:var(--soft);margin-top:clamp(40px,6vw,68px);padding-block:clamp(36px,5vw,56px)}
+.c4{border-bottom:1px solid var(--line,#d9e2e8)}.c4 summary{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:14px 0;cursor:pointer;list-style:none}.c4 summary::-webkit-details-marker{display:none}.c4 summary>img{width:104px;height:78px;object-fit:cover;border-radius:10px;flex:none}.c4 summary img+span{flex:1;min-width:0}.c4 summary img+span b{display:block}.c4 small{display:block;font-weight:400;font-size:14px;opacity:.75}.c4 summary .pr{text-align:right;white-space:nowrap}.c4 .mo::after{content:' ▾'}.c4[open] .mo::after{content:' ▴'}.c4 .list{margin-bottom:14px}
+.combo{display:grid;grid-template-columns:1.35fr 1fr;gap:28px;align-items:start}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}.form .f{grid-column:1/-1}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.sum{position:sticky;top:84px;display:grid;gap:12px}.sum dl{display:grid;grid-template-columns:1fr auto;gap:6px 16px;margin:0}.sum dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}.sum dt{color:var(--mut)}
+.tot{font:700 32px/1.1 'Bricolage Grotesque',sans-serif;color:var(--price)}
+.gal{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin-bottom:26px}.gal img{width:100%;height:100%;object-fit:cover;border-radius:var(--r);max-height:440px;min-height:0}.gal.one{grid-template-columns:1fr}.gal .st{display:grid;gap:12px;grid-template-rows:1fr 1fr;max-height:440px}
+.gal .st img{max-height:214px}
+.hot{display:grid;grid-template-columns:1.7fr 1fr;gap:36px;align-items:start}
+.rate{margin-bottom:30px}.rate h3{margin-bottom:10px}
+.per .chip{border-radius:11px;font-size:14px;line-height:1.4}
+.room{display:grid;grid-template-columns:1fr auto auto;gap:14px;align-items:center;padding:12px 4px;border-bottom:1px solid var(--line)}
+.room .pr{font-size:17px}.room button{min-height:44px;padding:6px 14px}
+.note{background:var(--soft);border-radius:11px;padding:12px 16px;font-size:15px}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;font-weight:600;min-height:44px}details ul{margin:0 0 16px;padding-left:20px;font-size:15px}
+.lt{display:grid;gap:12px;padding-bottom:18px}.lt>div{display:grid;grid-template-columns:110px 1fr;gap:4px 16px}.lt p+p{margin-top:6px}
+.day{display:grid;grid-template-columns:1fr 110px 110px auto;gap:6px 20px;align-items:center;padding:14px 4px;border-bottom:1px solid var(--line)}
+.back{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
+footer{background:#0d3d63;color:#e6f1f8;padding-block:40px 100px}footer .w{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px}footer a{color:#fff;display:inline-flex;min-height:36px;align-items:center}footer h3{margin-bottom:6px}
+dialog{border:0;border-radius:18px;padding:0;width:min(540px,calc(100vw - 24px));max-height:92vh;background:var(--card);color:var(--ink)}dialog::backdrop{background:#04182799}
+dialog form{padding:22px;display:grid;gap:14px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.x{width:44px;height:44px;border:0;background:var(--soft);border-radius:50%;font-size:22px;cursor:pointer}
+textarea{min-height:170px;line-height:1.5;resize:vertical}.act{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.call{display:none}.empty{padding:28px 4px;color:var(--mut)}
+@media(min-width:1101px){.nat .area:nth-child(12),.nat .area:nth-child(16){grid-column:span 2}}
+@media(max-width:1100px){.pics.g4,.hotf{grid-template-columns:1fr 1fr}.nat{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:900px){
+.six{grid-template-columns:repeat(3,1fr);margin-top:-60px;gap:10px}.six b{font-size:16px}.six span{padding:40px 10px 9px}.sl .w{padding-block:36px 110px;min-height:470px}.dots{bottom:64px}
+.visa{grid-template-columns:1fr}.visa img{max-height:240px;order:-1}.step{grid-template-columns:1fr;gap:20px}
+header .w{flex-wrap:wrap;gap:0 12px;padding-block:6px 0}.logo img{height:36px}
+nav{width:100%;margin:0 -6px;justify-content:space-between}nav a{padding:0 7px;font-size:14px;white-space:nowrap;border-radius:8px 8px 0 0}
+html{scroll-padding-top:116px}.zh{margin-left:auto}
+.areas{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:10px}.area b{font-size:18px}.area span{padding:36px 12px 10px;font-size:13px}.area.big{grid-row:span 1}
+.cols,.combo,.hot,footer .w{grid-template-columns:1fr}.sum{position:static}.bar{grid-template-columns:1fr 1fr}
+.find{grid-template-columns:1fr 1fr}.find .btn{grid-column:1/-1}
+.fl{grid-template-columns:1fr auto;padding-block:16px}.fl>.d,.fl>.leg,.fl>.s{grid-column:1/-1}.fl .pr{text-align:left}
+.dk{display:none}.mb{display:inline}.call{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset:auto 0 0;z-index:4;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line)}}
+@media(max-width:600px){.lt>div{grid-template-columns:1fr}.day{grid-template-columns:1fr 1fr auto}.day>:first-child{grid-column:1/-1}}
+@media(max-width:560px){.pics.g4,.pics.g3,.pics{grid-template-columns:1fr 1fr;gap:18px 12px}.pic h3{font-size:16px}.nat{grid-template-columns:1fr 1fr;grid-auto-rows:140px}.nat .area:nth-child(8){grid-column:auto}.nat .area:nth-child(16){grid-column:span 2}.hotf{grid-template-columns:1fr}nav{margin:0;overflow-x:auto;scrollbar-width:none}nav a{padding:0 4px;font-size:13px}.c4 summary>img{width:72px;height:72px}}
+@media(max-width:480px){.form{grid-template-columns:1fr}.room{grid-template-columns:1fr auto}.room .n{grid-column:1/-1}.gal{grid-template-columns:1fr}.gal .st{grid-template:1fr/1fr 1fr}.hero .w{padding-block:48px 66px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a class="logo" href="#trang-chu" aria-label="ANK Group, trang chủ"><img src="logo.png" alt="ANK Group"></a>
+<a class="btn g zh" id="hz" href="https://zalo.me/0868930396" target="_blank" rel="noopener" style="order:2">Zalo 0868.930.396</a>
+<nav aria-label="Các mục" style="order:3"><a href="#combo">Combo</a><a href="#trong-nuoc" data-v="trong-nuoc"><span class="dk">Tour trong nước</span><span class="mb">Trong nước</span></a><a href="#nuoc-ngoai"><span class="dk">Tour nước ngoài</span><span class="mb">Nước ngoài</span></a><a href="#quy-phong"><span class="dk">Khách sạn&nbsp;</span>5 sao</a><a href="#ve-may-bay">Vé bay</a><a href="#visa">Visa</a></nav>
+</div></header>
+<main id="m"><p class="w empty">Đang tải bảng giá…</p></main>
+<footer id="lien-he"><div class="w">
+<div><h3>Công ty Cổ phần Đầu tư ANK Group</h3><p>ANK Group Investment JSC<br>Mã số thuế: 0110762610<br>Địa chỉ: Số nhà 12H1, ngõ 190 Lò Đúc, phường Hai Bà Trưng, Hà Nội<br><a href="https://www.google.com/maps/search/?api=1&amp;query=190+L%C3%B2+%C4%90%C3%BAc%2C+Hai+B%C3%A0+Tr%C6%B0ng%2C+H%C3%A0+N%E1%BB%99i" target="_blank" rel="noopener">Xem đường đi trên bản đồ</a></p></div>
+<div><h3>Liên hệ đặt dịch vụ</h3><p>Mrs. Thảo Hoàng<br><a href="tel:0868930396">Gọi hotline 0868.930.396</a><br><a href="https://zalo.me/0868930396" target="_blank" rel="noopener">Nhắn Zalo 0868.930.396</a><br><a href="https://zalo.me/0799636828" target="_blank" rel="noopener">Nhắn Zalo 0799.636.828</a><br><a href="https://m.me/ANKGroupTravel.Services" target="_blank" rel="noopener">Nhắn tin Facebook</a></p></div>
+<div><h3>Theo dõi ANK</h3><p><a href="https://www.facebook.com/ANKGroupTravel.Services/" target="_blank" rel="noopener">Facebook ANK Group Travel</a><br><a href="https://zalo.me/g/iwexlu862" target="_blank" rel="noopener">Vào nhóm Zalo săn deal của ANK</a></p></div>
+</div></footer>
+<div class="call"><a class="btn g" href="tel:0868930396">Gọi hotline</a><button class="btn o" id="ask">Nhắn đặt chỗ</button></div>
+<dialog id="dl" aria-labelledby="dt"><form method="dialog">
+<div class="top"><h2 id="dt" style="font-size:24px">Gửi yêu cầu cho ANK</h2><button class="x" value="x" aria-label="Đóng">×</button></div>
+<div class="act"><label>Tên của bạn<input id="fn" autocomplete="name"></label><label>Số điện thoại<input id="fp" inputmode="tel" autocomplete="tel"></label></div>
+<label>Nội dung (sửa thoải mái)<textarea id="ft"></textarea></label>
+<p class="s" id="st" role="status">Bấm sao chép, mở Zalo rồi dán vào khung chat. ANK sẽ kiểm tra chỗ và báo giá chính xác.</p>
+<div class="act"><button type="button" class="btn g" id="cp">1. Sao chép</button><a class="btn o" id="oz" href="https://zalo.me/0868930396" target="_blank" rel="noopener">2. Mở Zalo dán gửi</a></div>
+</form></dialog>
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s), M=$('#m');
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const V=n=>n.toLocaleString('vi-VN')+'đ';
+const KH=[['Sapa','sapa','topas_1','nui','big'],['Phú Quốc','phu-quoc','crowne-pq_1','bien','wide'],['Nha Trang – Cam Ranh','nha-trang','sixsenses-nvb_1','bien',''],['Quy Nhơn','quy-nhon','crown-qn_1','bien',''],['Hạ Long','ha-long','radisson-hl_1','bien','wide'],['Ninh Bình','ninh-binh','vedana_2','nui',''],['Đà Lạt','da-lat','dalatpalace_1','nui',''],['Tam Đảo – Vĩnh Phúc','tam-dao','delamour_1','nui',''],['Đà Nẵng','da-nang','shilla_1','bien',''],['Hòa Bình','hoa-binh','mandala_1','nui','wide'],['Hải Phòng – Cát Bà','hai-phong','','dao',''],['Phú Thọ','phu-tho','','nui',''],['Côn Đảo','con-dao','','bien','wide']]
+ .map(([n,s,p,t,c])=>({n,s,p,t,c}));
+const TO={'Phú Quốc':'Phú Quốc','Nha Trang':'Nha Trang – Cam Ranh','Đà Nẵng':'Đà Nẵng','Quy Nhơn':'Quy Nhơn','Đà Lạt':'Đà Lạt','Côn Đảo':'Côn Đảo'};
+let D=[],F=[],T={tour:[],ngay:[]};
+/* tour đi từ Hà Nội: danh sách ở tourhn.json, lịch trình ở tourct-hn.json / tourct-qt.json, tải khi mở */
+let N=[];const CT_={};const KK=x=>x.k,lo=x=>Math.min(...x.k.map(k=>k[1])),thu=s=>TH[dv(s).getDay()]+', '+dd(s);
+const VT={hn:['Phú Quốc','Côn Đảo','Nha Trang – Đà Lạt','Huế – Đà Nẵng','Quy Nhơn – Phú Yên','Tây Nguyên','Miền Tây – Sài Gòn','Mũi Né – Phú Quý','Miền Bắc'],qt:['Bắc Kinh – Thượng Hải','Côn Minh – Lệ Giang','Thành Đô – Cửu Trại Câu','Trương Gia Giới','Cáp Nhĩ Tân','Tây An – Lạc Dương','Tân Cương','Nam Ninh – Quảng Châu','Hồng Kông','Đài Loan','Hàn Quốc','Nhật Bản','Thái Lan','Singapore – Malaysia','Ấn Độ','Sri Lanka','Thổ Nhĩ Kỳ','Ai Cập','Nga','Trung Á','Châu Âu']};
+const NUOC={'Châu Âu':'q-178','Bắc Kinh – Thượng Hải':'q-265','Côn Minh – Lệ Giang':'q-242','Hàn Quốc':'q-72','Nhật Bản':'q-83','Đài Loan':'q-97','Thành Đô – Cửu Trại Câu':'p-3','Trương Gia Giới':'q-6','Cáp Nhĩ Tân':'q-52','Hồng Kông':'q-217','Singapore – Malaysia':'p-63','Thái Lan':'p-49','Thổ Nhĩ Kỳ':'q-148','Nga':'p-80','Ai Cập':'q-156','Ấn Độ':'q-142'};
+const VISA=['Trung Quốc','Hàn Quốc','Nhật Bản','Đài Loan','Hồng Kông','Châu Âu (Schengen)','Ấn Độ','Thổ Nhĩ Kỳ','Ai Cập','Nga'];
+const tph=(x,i=0)=>x.ph[i]?pic(x.ph[i],x.n):`<div class="area" style="aspect-ratio:4/3;margin-bottom:8px">${scene('nui')}</div>`;
+const nc=x=>{const L=x.k.slice(0,3).map(k=>dd(k[0]).slice(0,5));return `<a class="pic" href="#${x.id}">${tph(x)}<h3>${E(x.n)}</h3><p class="s">${x.d} ngày ${x.e} đêm${x.hk?', '+E(x.hk):''}</p><p class="s">Đi ${L.join(', ')}${x.k.length>3?` và ${x.k.length-3} ngày khác`:''}</p><p>Từ <span class="pr">${V(lo(x))}</span></p></a>`};
+const depr=(x,i)=>{const k=x.k[i];return `<div class="dep"><div><b>${thu(k[0])}</b>${k[2]<=5?`<br><span class="sold">Sắp hết chỗ</span>`:''}</div><span class="pr">${V(k[1])}</span><button class="btn g" data-nd="${i}" aria-label="Đặt ngày ${dd(k[0])}">Đặt</button>${k[3]?`<span class="s">Trẻ em 5 đến dưới 10 tuổi ${V(k[3][0])}, 2 đến dưới 5 tuổi ${V(k[3][1])}, dưới 2 tuổi ${V(k[3][2])}</span>`:''}</div>`};
+function tourn(id){const x=N.find(x=>x.id==id),bk=id[5]=='h'?'trong-nuoc':'nuoc-ngoai';if(!x)return `<section class="w"><p class="empty">Tour này đã hết ngày khởi hành.</p><a href="#${bk}">Xem các tour khác</a></section>`;
+ const c=CT_[x.t]?.[id];if(!CT_[x.t])fetch(`tourct-${x.t}.json`).then(r=>r.json()).then(j=>{CT_[x.t]=j;if(RT()==id)draw()}).catch(()=>{const e=$('#lt');if(e)e.textContent='Chưa tải được lịch trình. Bạn tải lại trang hoặc nhắn ANK gửi qua Zalo.'});
+ const ul=l=>`<ul>${l.map(a=>`<li>${E(a)}</li>`).join('')}</ul>`,ph=x.ph,D0=x.k.map((_,i)=>depr(x,i));
+ return `<section class="w" style="padding-top:12px"><a class="back" href="#${bk}">Tất cả tour ${x.t=='hn'?'trong nước':'nước ngoài'}</a><div class="hd" style="margin:6px 0 14px"><div><h1>${E(x.n)}</h1></div><p>Từ <span class="pr" style="font-size:28px">${V(lo(x))}</span> <span class="s">/khách</span></p></div>
+<ul class="fact"><li>${x.d} ngày ${x.e} đêm</li><li>Đi từ Hà Nội</li>${x.hk?`<li>${E(x.hk)}</li>`:''}${x.hl?`<li>${E(x.hl)}</li>`:''}${x.sh===0?'<li>Không vào điểm mua sắm</li>':x.sh===1?'<li>Có ghé điểm mua sắm</li>':''}${x.vat===1?'<li>Giá đã gồm VAT</li>':x.vat===0?'<li>Giá chưa gồm VAT</li>':''}</ul>
+${ph.length?`<div class="gal ${ph.length<3?'one':''}">${pic(ph[0],x.n)}${ph.length>2?`<div class="st">${ph.slice(1,3).map(a=>pic(a,x.n)).join('')}</div>`:''}</div>`:''}
+<div class="hot"><div><h2 style="margin-bottom:8px">Lịch trình</h2>${c?c.l.map((d,i)=>`<details${i?'':' open'}><summary>Ngày ${i+1}: ${E(d.t)}${d.a?`<span class="s" style="display:block;font-weight:400">${E(d.a)}</span>`:''}</summary><div class="lt">${d.l.map(([a,l])=>`<div${a?'':' style="grid-template-columns:1fr"'}>${a?`<b>${E(a)}</b>`:''}<div>${l.map(c=>`<p>${E(c)}</p>`).join('')}</div></div>`).join('')}</div></details>`).join('')+'<p class="s" style="margin-top:14px">Giờ bay và thứ tự tham quan có thể đổi theo thực tế, ANK gửi lịch trình chốt trước ngày đi.</p>':'<p class="empty" id="lt">Đang tải lịch trình…</p>'}</div>
+<aside><div class="box"><h2 style="font-size:24px;margin-bottom:6px">Ngày khởi hành</h2><p class="s">Giá mỗi người lớn</p>${D0.slice(0,6).join('')}${D0.length>6?`<details><summary>Xem thêm ${D0.length-6} ngày</summary>${D0.slice(6).join('')}</details>`:''}<button class="btn o" data-nd="" style="width:100%;margin-top:16px">Hỏi tour này</button></div>
+${c?`<div style="margin-top:14px">${[['g','Giá đã bao gồm'],['k','Giá chưa bao gồm'],['e','Trẻ em'],['n','Lưu ý khi đặt tour']].filter(a=>c.i[a[0]]?.length).map(([a,b],i)=>`<details${i<2?' open':''}><summary>${b}</summary>${ul(c.i[a])}</details>`).join('')}</div>`:''}</aside></div></section>`}
+const ds=t=>{const qt=t=='qt';let L=N.filter(x=>x.t==t);const vs=VT[t].filter(v=>L.some(x=>x.v==v)),ms=[...new Set(L.flatMap(x=>x.k.map(k=>k[0].slice(0,7))))].sort();if(!vs.includes(st.nv))st.nv='';if(!ms.includes(st.nm))st.nm='';
+ const gm=x=>Math.min(...x.k.filter(k=>!st.nm||k[0].startsWith(st.nm)).map(k=>k[1]));L=L.filter(x=>(!st.nv||x.v==st.nv)&&(!st.nm||x.k.some(k=>k[0].startsWith(st.nm)))&&(!st.nd||x.d==st.nd||st.nd==9&&x.d>=8)).map(x=>st.nm?{...x,k:x.k.filter(k=>k[0].startsWith(st.nm))}:x).sort((a,b)=>st.no=='n'?a.k[0][0].localeCompare(b.k[0][0]):gm(a)-gm(b));
+ return `<div class="bar">${sel('nv',qt?'Điểm đến':'Khu vực',[['','Tất cả'],...vs.map(v=>[v,v])],st.nv)}${sel('nm','Tháng đi',[['','Tất cả'],...ms.map(m=>[m,'Tháng '+ +m.slice(5)+'/'+m.slice(0,4)])],st.nm)}${sel('nd','Số ngày',[['','Tất cả'],...(qt?[3,4,5,6,7]:[2,3,4,5]).map(n=>[n,n+' ngày']),...(qt?[[9,'Từ 8 ngày']]:[])],st.nd)}${sel('no','Sắp xếp',[['p','Giá thấp nhất'],['n','Khởi hành sớm nhất']],st.no)}</div><p class="s" style="margin-bottom:16px">${L.length} tour phù hợp</p>${L.length?`<div class="pics g4">${L.slice(0,st.nn).map(nc).join('')}</div>`:'<p class="empty">Chưa có tour nào khớp. Bạn đổi tháng hoặc nhờ ANK báo tour bên dưới.</p>'}${L.length>st.nn?`<p style="margin-top:26px"><button class="btn g" id="nmo">Xem thêm ${L.length-st.nn} tour</button></p>`:''}`};
+const HOT=[['Côn Đảo','h-7','Mùa lễ và cuối tuần rất nhanh hết chỗ','Tôi muốn đặt sớm vé Côn Đảo dịp lễ.\nDịp lễ hoặc ngày đi:\nSố khách:','Đặt sớm vé mùa lễ',()=>1],['Đà Lạt','h-31','Săn mây, ngắm hoa, trốn nóng mùa hè','Tôi muốn hỏi vé Đà Lạt.\nNgày đi, ngày về:\nSố khách:','Hỏi vé Đà Lạt',()=>1],['Nha Trang','t-vinwonders','Cuối tuần và hè từ tháng 4 đến tháng 9','Tôi muốn đặt vé Nha Trang cuối tuần hoặc dịp hè (tháng 4 đến tháng 9).\nNgày đi, ngày về:\nSố khách:','Đặt sớm vé hè',f=>[4,5,6].includes(dv(f.d1).getDay())],['Phú Quốc','x-pq1','Tháng 1, 2, 3 biển êm, nắng đẹp','Tôi muốn hỏi vé Phú Quốc tháng 1 đến tháng 3.\nNgày đi, ngày về:\nSố khách:','Hỏi vé Phú Quốc',f=>f.d1<'2027-04']];
+const hotf=()=>`<div class="hotf">${HOT.map(([b,i,t,a,n,q])=>{const L=F.filter(f=>f.b==b&&f.a=='Hà Nội'&&f.d2&&f.p&&q(f)),m={};L.forEach(f=>{const k=f.d1.slice(0,7);if(!m[k]||f.p<m[k].p)m[k]=f});const ks=Object.keys(m).sort().slice(0,4);return `<article><img src="img/${i}.jpg" alt="${b}" loading="lazy"><div><h3>Hà Nội – ${b}</h3><p class="s">${t}</p>${ks.length?`<p>Khứ hồi từ <span class="pr" style="font-size:20px">${V(Math.min(...ks.map(k=>m[k].p)))}</span></p><ul>${ks.map(k=>`<li><span>Tháng ${+k.slice(5)}/${k.slice(0,4)}</span><span class="pr">từ ${V(m[k].p)}</span></li>`).join('')}</ul><a class="back" href="#ve-may-bay" data-hv="${b}">Xem ngày bay</a>`:''}<button class="btn o" data-ask="${E(a)}">${n}</button></div></article>`}).join('')}</div>`;
+const visaB=()=>`<div class="visa"><div><h2>Dịch vụ visa du lịch</h2><p>ANK tư vấn giấy tờ theo từng trường hợp, điền tờ khai, đặt lịch và theo dõi hồ sơ cho bạn.</p><ul>${VISA.map(v=>`<li>${v}</li>`).join('')}</ul><button class="btn o" data-ask="Tôi cần làm visa.\nNước muốn đi:\nNgày dự kiến đi:\nSố người:\nNghề nghiệp:">Nhờ ANK tư vấn visa</button></div><img src="img/q-175.jpg" alt="Khải Hoàn Môn, Paris" loading="lazy"></div>`;
+const DP={'Đà Nẵng':'h-45','Nha Trang':'t-vinwonders','Phú Quốc':'x-pq1','Đà Lạt':'h-31','Quy Nhơn':'t-eogio','Côn Đảo':'h-7'};
+const TETD=k=>k[0]>='2027-02-04'&&k[0]<='2027-02-12';
+const VAT='Giá mỗi khách, chưa gồm VAT 8%.', ND=x=>x.e==x.d-1?`${x.d} ngày ${x.e} đêm`:`${x.d} ngày ${x.e} đêm, bay tối ngày đầu`;
+const tcard=x=>`<a class="pic" href="#${x.id}">${pic(x.ph[0],x.n)}<h3>${E(x.n)}</h3><p class="s">${ND(x)}${x.m?`, nhóm từ ${x.m} khách`:''}</p><p>Từ <span class="pr">${V(x.p[0])}</span> <span class="s">/khách, chưa VAT</span></p></a>`;
+function tour(id){const x=T.tour.find(x=>x.id==id);if(!x)return `<section class="w"><p class="empty">Không tìm thấy tour này.</p><a href="#tour">Xem tất cả tour</a></section>`;
+ const h=st.sao,p=x.p[h],ul=l=>`<ul>${l.map(a=>`<li>${E(a)}</li>`).join('')}</ul>`,ph=x.ph;
+ return `<section class="w" style="padding-top:12px"><a class="back" href="#tour">Tất cả tour</a><div class="hd" style="margin-top:6px"><div><h1>${E(x.n)}</h1><p>${ND(x)}${x.m?`, nhận nhóm từ ${x.m} khách`:', ghép đoàn'}</p></div></div>
+<div class="gal ${ph.length<3?'one':''}">${pic(ph[0],x.n)}${ph.length>2?`<div class="st">${ph.slice(1,3).map(a=>pic(a,x.n)).join('')}</div>`:''}</div>
+<div class="hot"><div><h2 style="margin-bottom:8px">Lịch trình</h2>${x.l.map((d,i)=>`<details${i?'':' open'}><summary>Ngày ${i+1}: ${E(d.t)}${d.a?`<span class="s" style="display:block;font-weight:400">${E(d.a)}</span>`:''}</summary><div class="lt">${d.l.map(([a,l])=>`<div><b>${E(a)}</b><div>${l.map(c=>`<p>${E(c)}</p>`).join('')}</div></div>`).join('')}</div></details>`).join('')}<p class="s" style="margin-top:14px">Lịch trình có thể đổi thứ tự theo thời tiết và điều kiện thực tế.</p></div>
+<aside><div class="box sum"><p class="s">Chọn hạng khách sạn</p><div class="chips" role="group" aria-label="Hạng khách sạn" style="margin:0">${[3,4,5].map((s,i)=>`<button class="chip" data-sao="${i}" aria-pressed="${i==h}">${s} sao</button>`).join('')}</div>
+<div><p class="tot">${V(p)}</p><p class="s">mỗi khách, chưa gồm VAT 8%</p></div><p>Đã gồm VAT 8%: <b>${V(p*1.08)}</b></p>${x.w?`<p class="note">Thứ 6 và thứ 7 phụ thu ${V(x.w)}/khách.</p>`:''}<button class="btn o" data-dt="1">Đặt tour này</button></div>
+<div style="margin-top:14px">${[['g','Giá đã bao gồm'],['k','Giá chưa bao gồm'],['e','Trẻ em']].filter(a=>x.i[a[0]]).map(([a,b],i)=>`<details${i<2?' open':''}><summary>${b}</summary>${ul(x.i[a])}</details>`).join('')}</div></aside></div></section>`}
+const st={dip:'all',khu:'',a:'Hà Nội',b:'',m:'',o:'d',n:20,tour:'Tour ghép',nv:'',nm:'',nd:'',no:'p',nn:12,sl:0,cs:'',c4:'',c4m:'',tv:'',td:'',tn:12,sao:0,c:{}};
+const dv=s=>new Date(s+'T00:00:00'), dd=s=>s?s.slice(8)+'/'+s.slice(5,7)+'/'+s.slice(0,4):'', TH=['CN','T2','T3','T4','T5','T6','T7'];
+const dem=f=>Math.round((dv(f.d2)-dv(f.d1))/864e5);
+const CT=/cuối tuần|thứ\s*(7|bảy)|(?<!CN\s*[-–]\s*)\bT7\b|weekend/i;
+const pic=(x,a='')=>`<img src="${E(x)}" alt="${E(a)}" loading="lazy">`;
+const scene=t=>{const h=t=='bien'?`<path fill="#2f8fa8" d="M0 190h400v110H0z"/><path fill="#1d7490" d="M0 225q50-14 100 0t100 0 100 0 100 0v75H0z"/><path fill="#1e6a62" d="M210 190q55-78 105-52 40-34 85 6v46z"/>`:
+ t=='dao'?`<path fill="#2f8fa8" d="M0 200h400v100H0z"/><path fill="#1e6a62" d="M20 200q4-96 44-100 34 6 40 100zM140 200q10-140 54-134 40 14 42 134zM270 200q2-84 36-88 42-26 60 88z"/><path fill="#17556f" d="M0 240q50-12 100 0t100 0 100 0 100 0v60H0z"/>`:
+ `<path fill="#4a93a6" d="M0 170q90-80 160-30 60-70 130-10 60-40 110 10v160H0z"/><path fill="#2b7a7d" d="M0 215q80-60 170-15 90-60 230 0v100H0z"/><path fill="#1c5b57" d="M0 255q120-50 220-10 90-30 180 5v50H0z"/>`;
+ return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#a9dbe3" d="M0 0h400v300H0z"/><circle cx="292" cy="82" r="30" fill="#ffd9a0"/>${h}</svg>`};
+/* giá thấp nhất ở các cột cuối tuần */
+const wk=x=>{let lo=0;for(const t of x.tb)t.c.forEach((c,i)=>{if(CT.test(c)&&!/^((?!cuối).)*trong tuần/i.test(c))for(const r of t.r){const p=r[1][i];if(p>5e5&&(!lo||p<lo))lo=p}});return lo};
+/* ngày trong nhãn cột: 1 = đúng giai đoạn, 0 = không ghi rõ, -1 = khác giai đoạn */
+const fit=(txt,iso)=>{const y=+iso.slice(0,4),q=dv(iso).getTime(),s=txt.replace(/\s/g,' ');
+ const re=/(\d{1,2})(?:[\/.](\d{1,2}))?(?:[\/.]((?:20)?\d\d))?\s*(?:-|–|đến|tới)\s*(\d{1,2})[\/.](\d{1,2})(?:[\/.]((?:20)?\d\d))?/g;let m,any=0;
+ while(m=re.exec(s)){let[,a,b,c,e,f,g]=m;b=b||f;if(b>12||f>12||a>31||e>31)continue;any=1;g=g?(+g%100)+2000:0;c=c?(+c%100)+2000:0;
+  for(const Y of g?[g]:c?[+b>+f?c+1:c]:[y,y+1]){const e1=new Date(Y,f-1,e).getTime(),s1=new Date(c||(+b>+f?Y-1:Y),b-1,a).getTime();if(q>=s1&&q<=e1)return 1}}
+ return any?-1:0};
+const qua=(s,iso)=>{const e=[...s.matchAll(/(?:-|–|đến|tới)\s*(\d{1,2})[\/.](\d{1,2})[\/.](?:20)?(\d\d)(?!\d)/g)];return e.length>0&&!s.includes('…')&&e.every(m=>new Date(2000+ +m[3],m[2]-1,+m[1])<dv(iso))&&!/(nay|từ)\b.*đặt|đặt phòng|thời gian đặt/i.test(s)};
+const loc=(x,iso)=>{const tb=x.tb.map(t=>{const k=t.c.map((_,i)=>i).filter(i=>!qua(t.c[i],iso));return{t:t.t,c:k.map(i=>t.c[i]),r:t.r.map(r=>[r[0],k.map(i=>r[1][i])]).filter(r=>r[1].some(Boolean))}}).filter(t=>t.r.length&&!qua(t.t||'',iso));
+ if(tb.length){const p=tb.flatMap(t=>t.r.flatMap(r=>r[1])).filter(p=>p>=x.lo);if(p.length){x.tb=tb;x.lo=Math.min(...p)}}return x};
+const we=iso=>[5,6].includes(dv(iso).getDay());
+function opts(x,iso){const o=[];x.tb.forEach((t,ti)=>t.c.forEach((c,ci)=>t.r.forEach((r,ri)=>{if(r[1][ci]){let f=fit(c,iso);if(!f)f=fit(t.t||'',iso);let w=f*10;if(CT.test(c))w+=we(iso)?2:-2;else if(/trong tuần/i.test(c))w+=we(iso)?-1:1;if(/lễ|tết|đỉnh/i.test(c)&&f<1)w-=4;o.push({ti,ci,ri,f,w,p:r[1][ci],r:r[0],c:[x.tb.length>1&&t.t,c].filter(Boolean).join(' · ')})}})));return o}
+const best=(x,iso)=>opts(x,iso).filter(o=>o.p>=7e5).sort((a,b)=>b.w-a.w||a.p-b.p)[0];
+
+const areaT=k=>{const n=D.filter(x=>x.k==k.n&&x.s=='ks').length;return `<a class="area ${k.c}" href="#khu-${k.s}">${k.p?pic(`img/${k.p}.jpg`):scene(k.t)}<span><b>${E(k.n)}</b>${n} khách sạn, resort</span></a>`};
+const card=x=>`<a class="pic" href="#ks-${x.id}">${pic(x.ph[0],x.n)}<h3>${E(x.n)}</h3><p class="s">${E(x.k)}${x.d?', '+E(x.d):''}</p><p>Từ <span class="pr">${V(px(x))}</span> <span class="s">/phòng/đêm</span></p></a>`;
+const px=x=>st.dip=='ct'&&x.s=='ks'&&wk(x)||x.lo;
+const row=x=>`<a class="row" href="#ks-${x.id}"><div><h3>${E(x.n)}</h3><p class="s">${E([x.d,x.ad&&x.ad!=x.k?x.ad:''].filter(Boolean).join(' · ')||x.tb.reduce((s,t)=>s+t.r.length,0)+' mức phòng')}</p></div><p class="pr"><small>${st.dip=='ct'?'cuối tuần từ':'từ'}</small>${V(px(x))}</p></a>`;
+const DIP=[['all','Tất cả'],['ct','Cuối tuần'],['Tết Dương lịch 2027','Tết Dương lịch 2027'],['Tết Nguyên đán 2027','Tết Nguyên đán 2027']];
+const sel=(id,l,o,v)=>`<label>${l}<select id="${id}">${o.map(([a,b])=>`<option value="${E(a)}"${a==v?' selected':''}>${E(b)}</option>`).join('')}</select></label>`;
+
+/* combo khách sạn 4 sao: giá mỗi khách đã tính sẵn trong combo4.json (2 người lớn một phòng) */
+let C4=[];
+const c4o=(h,o,i,j)=>`<div class="fl"><p class="d">${TH[dv(o.f.d1).getDay()]}, ${dd(o.f.d1).slice(0,5)}<br><span class="s">đến ${dd(o.f.d2).slice(0,5)}</span></p><div class="leg"><span class="s">${o.n+1} ngày ${o.n} đêm, từ ${E(o.f.a)}</span><br><b>${E(o.f.t1)}</b> <span class="s">${E(o.f.f1)}</span></div><div class="leg"><span class="s">Bay về</span><br><b>${E(o.f.t2)}</b> <span class="s">${E(o.f.f2)}</span></div><p class="s">${E(o.f.air)}${o.f.bag?'<br>'+E(o.f.bag):''}${o.f.n<=5?`<br>Còn ${o.f.n} chỗ`:''}</p><p class="pr">${V(o.p)}</p><button class="btn g" data-c4="${i}-${j}">Đặt</button></div>`;
+const c4r=(h,m,op)=>{const i=C4.indexOf(h),L=h.fs.map((o,j)=>[o,j]).filter(([o])=>!m||o.f.d1.startsWith(m));return `<details class="c4"${op?' open':''}><summary><img src="img/${DP[h.b]||'x-pq1'}.jpg" alt="${E(h.b)}" loading="lazy"><span><b>${E(h.h)}</b><small>${h.s} sao, ${E(h.kv.includes(' - ')?h.kv.replace(' - ',', '):h.b+', '+h.kv)}</small><small class="mo">${L.length} chuyến bay để chọn</small></span><span class="pr"><small>từ</small>${V(L[0][0].p)}<small>/khách, ${L[0][0].n+1}N${L[0][0].n}Đ${L[0][0].f.a=='Hà Nội'?'':', từ '+E(L[0][0].f.a)}</small></span></summary><div class="list">${L.slice(0,8).map(([o,j])=>c4o(h,o,i,j)).join('')}</div>${L.length>8?'<p class="s" style="margin-top:10px">Đang hiện 8 ngày bay giá thấp nhất. Bạn chọn tháng để xem thêm ngày khác.</p>':''}</details>`};
+const c4v=()=>{const bs=[...new Set(C4.map(h=>h.b))];if(!bs.includes(st.c4))st.c4='';let L=C4.filter(h=>(!st.c4||h.b==st.c4)&&(!st.cs||h.s==st.cs));const ms=[...new Set(L.flatMap(h=>h.fs.map(o=>o.f.d1.slice(0,7))))].sort();if(!ms.includes(st.c4m))st.c4m='';const m=st.c4m;const lo=h=>h.fs.find(o=>!m||o.f.d1.startsWith(m));L=L.filter(lo).sort((a,b)=>lo(a).p-lo(b).p);
+ return `<section class="w"><div class="hd"><div><h1>Combo khách sạn 3, 4 sao và vé khứ hồi</h1><p>Bấm vào khách sạn để chọn ngày bay. Giá cho mỗi khách khi hai người lớn ở chung một phòng, gồm vé khứ hồi và tiền phòng.</p></div></div>
+<div class="chips" role="group" aria-label="Điểm đến">${['',...bs].map(b=>`<button class="chip" data-b4="${E(b)}" aria-pressed="${b==st.c4}">${E(b||'Tất cả')}</button>`).join('')}</div><div class="bar" style="grid-template-columns:repeat(2,minmax(0,300px))">${sel('s4','Hạng khách sạn',[['','3 và 4 sao'],[3,'3 sao'],[4,'4 sao']],st.cs)}${sel('m4','Tháng đi',[['','Tất cả'],...ms.map(x=>[x,'Tháng '+ +x.slice(5)+'/'+x.slice(0,4)])],m)}</div>
+<div>${L.map(h=>c4r(h,m)).join('')}</div><p class="note">Giá tính theo hạng phòng thấp nhất, chưa áp dụng cho dịp lễ Tết. Đêm cuối tuần có thể khác giá, ANK xác nhận lại chỗ và giá trước khi bạn chuyển khoản.</p></section>`};
+const c4top=()=>[...new Set(C4.map(h=>h.b))].map(b=>C4.find(h=>h.b==b));
+/* combo gợi ý: vé khứ hồi rẻ nhất ghép phòng có giá đúng giai đoạn bay */
+let CB;const combos=()=>CB||(CB=Object.entries(TO).map(([b,k])=>{const fs=F.filter(f=>f.b==b&&f.a=='Hà Nội'&&f.d2&&f.p&&f.n>=2&&dem(f)>=2&&dem(f)<=4).sort((a,b)=>a.p-b.p);let r;
+ for(const f of fs.slice(0,6)){for(const x of D)if(x.k==k&&x.s=='ks'){const o=best(x,f.d1);if(o&&o.f>0){const g=f.p+o.p*dem(f)/2;if(!r||g<r.g)r={g,f,x,o,b,k}}}}return r}).filter(Boolean));
+const cbc=r=>{const k=KH.find(k=>k.n==r.k),n=dem(r.f);return `<a class="pic" href="#combo" data-cb="${E(r.b)}">${r.x.ph?pic(r.x.ph[0],r.x.n):k.p?`<div class="cap">${pic(`img/${k.p}.jpg`,r.k)}<small>Ảnh: ${E((D.find(x=>x.ph&&x.ph.includes(`img/${k.p}.jpg`))||{n:r.k}).n)}</small></div>`:`<div class="area" style="aspect-ratio:4/3;margin-bottom:8px">${scene(k.t)}</div>`}<h3>Hà Nội – ${E(r.b)} ${n+1} ngày ${n} đêm</h3><p class="s">${E(r.x.n)}, bay ${dd(r.f.d1)}</p><p>Tạm tính từ <span class="pr">${V(Math.ceil(r.g/1e4)*1e4)}</span> <span class="s">/khách</span></p></a>`};
+
+const flr=(f,i)=>`<div class="fl"><p class="d">${TH[dv(f.d1).getDay()]}, ${dd(f.d1).slice(0,5)}${f.d2?`<br><span class="s">đến ${dd(f.d2).slice(0,5)}</span>`:''}</p>
+<div class="leg"><span class="s">${E(f.a)} đi ${E(f.b)}</span><br><b>${E(f.t1)||'Giờ bay báo sau'}</b> <span class="s">${E(f.f1)}</span></div>
+<div class="leg">${f.d2?`<span class="s">Chiều về</span><br><b>${E(f.t2)||'Giờ bay báo sau'}</b> <span class="s">${E(f.f2)}</span>`:`<span class="s">${f.g=='Quốc tế'?'Vé quốc tế':'Một chiều'}${f.g=='Charter Tết'?', chuyến tăng cường Tết':''}</span>`}</div>
+<p class="s">${E(f.air)}${f.bag?'<br>'+E(f.bag):''}${f.n&&f.n<=5?`<br>Còn ${+f.n} chỗ`:''}</p>
+<p class="pr">${f.p?V(f.p):'Hỏi giá'}</p><button class="btn g" data-fl="${i}">Giữ vé</button></div>`;
+
+const views={
+'trang-chu'(){const hn=N.filter(x=>x.t=='hn'),qt=N.filter(x=>x.t=='qt'),mn=L=>L.length?V(Math.min(...L.map(lo))):'',by=i=>N.find(x=>x.id==i),bs=c4top(),tet=N.filter(x=>x.k.some(TETD)).map(x=>({...x,k:x.k.filter(TETD)}));
+ const c0=C4.length?V(C4[0].fs[0].p):'',vr=v=>qt.filter(x=>x.v==v),SL=[['t-eogio','Nghỉ biển trọn gói vé và khách sạn','Combo khách sạn 3, 4 sao kèm vé khứ hồi: Đà Nẵng, Nha Trang, Phú Quốc, Đà Lạt, Côn Đảo.',c0,'combo','Chọn combo'],['q-83','Đi nước ngoài cùng đoàn từ Hà Nội',`${qt.length} tour có sẵn ngày khởi hành: Trung Quốc, Nhật Bản, Hàn Quốc, Đài Loan, châu Âu.`,mn(qt),'nuoc-ngoai','Xem tour nước ngoài'],['h-7','Khám phá Việt Nam cùng ANK','Côn Đảo, Phú Quốc, Tây Nguyên, miền Trung, Hà Giang. Có xe, khách sạn, bữa ăn và hướng dẫn viên.',mn(hn),'trong-nuoc','Xem tour trong nước'],['topas_1','Resort 5 sao cho kỳ nghỉ của gia đình','Giá từng hạng phòng tại 13 khu du lịch, có cả phòng Tết.','','quy-phong','Xem phòng 5 sao']];
+ const six=[['combo','x-pq1','Combo vé + phòng',c0&&'từ '+c0],['trong-nuoc','h-39','Tour trong nước',mn(hn)&&'từ '+mn(hn)],['nuoc-ngoai','q-52','Tour nước ngoài',mn(qt)&&'từ '+mn(qt)],['quy-phong','sixsenses-nvb_1','Phòng 5 sao','13 điểm đến'],['ve-may-bay','t-nhatho','Vé máy bay','các chặng hot'],['visa','q-178','Dịch vụ visa','tư vấn hồ sơ']];
+ return `<div class="sl" id="sl" aria-roledescription="carousel" aria-label="Sản phẩm nổi bật">${SL.map(([p,t,d,g,u,n],i)=>`<div class="${i==st.sl?'on':''}"><img src="img/${p}.jpg" alt=""${i?' loading="lazy"':''}><div class="w"><h${i?2:1}>${t}</h${i?2:1}><p>${d}</p>${g?`<p class="big"><small>từ</small> ${g}<small> /khách</small></p>`:''}<a class="btn o" href="#${u}">${n}</a></div></div>`).join('')}<p class="dots">${SL.map((s,i)=>`<button data-sl="${i}" aria-label="Xem: ${s[1]}"${i==st.sl?' aria-current="true"':''}></button>`).join('')}</p></div>
+<div class="w"><div class="six">${six.map(([u,p,n,g])=>`<a href="#${u}">${pic(`img/${p}.jpg`)}<span><b>${n}</b>${g}</span></a>`).join('')}</div></div>
+<section class="w"><div class="hd"><div><h2>Combo khách sạn 3, 4 sao và vé khứ hồi</h2><p>Giá mỗi khách khi hai người lớn ở chung một phòng.</p></div><a class="btn g" href="#combo">Xem tất cả combo</a></div><div class="pics g3">${bs.map(h=>{const o=h.fs.find(o=>o.f.a=='Hà Nội')||h.fs[0];return `<a class="pic" href="#combo" data-h4="${E(h.b)}">${pic(`img/${DP[h.b]||'x-pq1'}.jpg`,h.b)}<h3>${E(o.f.a)} – ${E(h.b)} ${o.n+1} ngày ${o.n} đêm</h3><p class="s">${E(h.h)}, ${h.s} sao</p><p class="s">Bay ${dd(o.f.d1)}, ${E(o.f.air)}</p><p>Từ <span class="pr" style="font-size:19px">${V(o.p)}</span></p></a>`}).join('')}</div></section>
+<div class="band"><div class="w"><div class="hd"><div><h2>Tour trong nước đi từ Hà Nội</h2><p>Trọn gói vé máy bay hoặc xe, khách sạn, bữa ăn, vé tham quan và hướng dẫn viên.</p></div><a class="btn" href="#trong-nuoc">Xem ${hn.length} tour</a></div><div class="pics g4">${['condao','pq-sang','dn-ha','nt-dl','hagiang','ple-md','disan','qn-py'].map(i=>by('tour-hn-'+i)).filter(Boolean).map(nc).join('')}</div></div></div>
+<section class="w"><div class="hd"><div><h2>Tour nước ngoài khởi hành đều</h2><p>Chọn nơi bạn muốn đi để xem ngày khởi hành và lịch trình từng ngày.</p></div><a class="btn g" href="#nuoc-ngoai">Xem ${qt.length} tour</a></div><div class="nat">${Object.entries(NUOC).filter(([v])=>vr(v).length).map(([v,p])=>`<a class="area" href="#nuoc-ngoai" data-rv="${E(v)}">${pic(`img/${p}.jpg`,v)}<span><b>${E(v)}</b>từ ${mn(vr(v))}</span></a>`).join('')}</div></section>
+${tet.length?`<div class="band"><div class="w"><div class="hd"><div><h2>Đi chơi Tết Nguyên đán 2027</h2><p>${tet.length} tour khởi hành từ 04/02 đến 12/02/2027.</p></div></div><div class="pics g4">${['tour-hn-sapa','tour-hn-dn-ha-tet','tour-hn-disan-tet','tour-hn-ple-tet','tour-qt-23-10','tour-qt-20-21','tour-qt-9-28','tour-qt-22-13'].map(i=>tet.find(x=>x.id==i)).filter(Boolean).map(nc).join('')}</div><h3 style="margin:34px 0 14px;font-size:22px">Phòng 5 sao dịp Tết còn giữ được</h3><div class="pics g4">${tetPick().map(card).join('')}</div><p style="margin-top:20px"><button class="btn g" data-dip="Tết Nguyên đán 2027">Xem tất cả phòng Tết</button></p></div></div>`:''}
+<section class="w"><div class="hd"><div><h2>Vé máy bay các chặng hot</h2><p>Giá khứ hồi cho một khách, bay từ Hà Nội.</p></div><a class="btn g" href="#ve-may-bay">Xem tất cả vé</a></div>${hotf()}</section>
+<section class="w"><div class="hd"><div><h2>Khách sạn, resort 5 sao được chọn nhiều</h2><p>Giá mỗi phòng mỗi đêm, có bảng giá từng hạng phòng.</p></div><a class="btn g" href="#quy-phong">Xem 13 điểm đến</a></div><div class="pics g4">${D.filter(x=>x.s=='ks'&&x.ph).sort((a,b)=>['Phú Quốc','Nha Trang – Cam Ranh','Đà Nẵng','Hạ Long','Sapa','Quy Nhơn','Đà Lạt','Ninh Bình'].indexOf(a.k)-['Phú Quốc','Nha Trang – Cam Ranh','Đà Nẵng','Hạ Long','Sapa','Quy Nhơn','Đà Lạt','Ninh Bình'].indexOf(b.k)).filter((x,i,a)=>x.k!='Tam Đảo – Vĩnh Phúc'&&x.k!='Hòa Bình'&&a.findIndex(y=>y.k==x.k)==i).slice(0,8).map(card).join('')}</div></section>
+<section class="w">${visaB()}</section>
+<section class="w"><h2 style="margin-bottom:22px">Đặt dịch vụ thế nào?</h2><ol class="step"><li><h3>Chọn trên web</h3><p>Chọn tour, combo, phòng hoặc chuyến bay bạn thích rồi bấm Đặt.</p></li><li><h3>Gửi qua Zalo</h3><p>Web soạn sẵn nội dung, bạn dán vào Zalo 0868.930.396.</p></li><li><h3>ANK xác nhận</h3><p>ANK kiểm tra chỗ, báo giá chính xác rồi bạn mới chuyển khoản.</p></li></ol></section>`},
+'trong-nuoc'(){return `<section class="w"><div class="hd"><div><h1>Tour trong nước</h1><p>Tour trọn gói đi từ Hà Nội theo ngày có sẵn. Nếu bạn tự lo vé máy bay, xem <a href="#tour">tour ghép tại điểm đến</a>.</p></div></div>${ds('hn')}<h2 style="margin:56px 0 18px">Muốn đi nơi khác?</h2>${formT('Ví dụ: Hà Giang, Côn Đảo','kyco','Bãi Kỳ Co, Quy Nhơn')}</section>`},
+'nuoc-ngoai'(){return `<section class="w"><div class="hd"><div><h1>Tour nước ngoài</h1><p>Tour đi theo đoàn từ Hà Nội, có ngày khởi hành và lịch trình từng ngày. Phần visa và phụ phí ghi trong từng tour.</p></div></div>${ds('qt')}<h2 style="margin:56px 0 18px">Chưa thấy nơi bạn muốn đi?</h2>${formT('Ví dụ: Úc, Dubai','','')}</section>`},
+'visa'(){return `<section class="w">${visaB().replace('<h2>','<h1>').replace('</h2>','</h1>')}</section><section class="w"><div class="cols"><div><h2 style="font-size:26px;margin-bottom:12px">ANK giúp bạn</h2><ul><li>Xem hồ sơ của bạn đang thiếu gì trước khi nộp</li><li>Hướng dẫn giấy tờ công việc, tài chính, nhân thân</li><li>Điền tờ khai và đặt lịch nộp hồ sơ</li><li>Theo dõi kết quả và báo lại cho bạn</li><li>Kết hợp vé máy bay, khách sạn hoặc tour nếu bạn cần</li></ul></div><div><h2 style="font-size:26px;margin-bottom:12px">Bạn chuẩn bị trước</h2><ul><li>Hộ chiếu còn hạn trên 6 tháng</li><li>Ngày dự kiến đi và về</li><li>Nghề nghiệp hiện tại</li><li>Các nước đã từng đi, nếu có</li></ul><p class="note">Giấy tờ và chi phí khác nhau theo từng nước và từng hồ sơ, bạn nhắn ANK để được báo cụ thể.</p></div></div></section><section class="w"><div class="hd"><h2>Tour nước ngoài đi theo đoàn</h2><a class="btn g" href="#nuoc-ngoai">Xem tất cả</a></div><div class="pics g4">${['tour-qt-21-5','tour-qt-20-26','tour-qt-22-14','tour-qt-30-61'].map(i=>N.find(x=>x.id==i)).filter(Boolean).map(nc).join('')}</div></section>`},
+'ve-may-bay'(){const u=k=>[...new Set(F.map(f=>f[k]))].sort((a,b)=>a.localeCompare(b,'vi'));
+ const A=u('a'),B=[...new Set(F.filter(f=>!st.a||f.a==st.a).map(f=>f.b))].sort((a,b)=>a.localeCompare(b,'vi'));if(!B.includes(st.b))st.b='';
+ const ms=[...new Set(F.map(f=>f.d1.slice(0,7)))].sort();
+ let L=F.filter(f=>(!st.a||f.a==st.a)&&(!st.b||f.b==st.b)&&(!st.m||f.d1.startsWith(st.m)));if(st.o=='p')L=[...L].sort((a,b)=>(a.p||1e12)-(b.p||1e12));
+ return `<section class="w"><div class="hd"><div><h1>Vé máy bay</h1><p>Giá cho một khách. Chuyến có ngày về là giá khứ hồi. Chỗ và giá được ANK kiểm tra lại trước khi xuất vé.</p></div></div><h2 style="font-size:26px;margin-bottom:16px">Chặng được đặt nhiều</h2>${hotf()}<h2 id="lb" style="font-size:26px;margin:44px 0 16px">Tìm chuyến bay</h2>
+<div class="bar">${sel('fa','Bay từ',[['','Tất cả'],...A.map(x=>[x,x])],st.a)}${sel('fb','Đến',[['','Tất cả'],...B.map(x=>[x,x])],st.b)}${sel('fm','Tháng đi',[['','Tất cả'],...ms.map(m=>[m,'Tháng '+ +m.slice(5)+'/'+m.slice(0,4)])],st.m)}${sel('fo','Sắp xếp',[['d','Ngày đi gần nhất'],['p','Giá thấp nhất']],st.o)}</div>
+<p class="s">${L.length} chuyến phù hợp</p><div class="list">${L.slice(0,st.n).map(f=>flr(f,F.indexOf(f))).join('')||'<p class="empty">Chưa có chuyến nào khớp. Bạn đổi tháng hoặc nhắn ANK tìm giúp.</p>'}</div>${L.length>st.n?'<p style="margin-top:20px"><button class="btn g" id="mo">Xem thêm chuyến</button></p>':''}</section>`},
+'quy-phong'(){const T=st.dip.startsWith('Tết'),k=KH.find(k=>k.n==st.khu);
+ let L=D.filter(x=>(!st.khu||x.k==st.khu)&&(T?x.d==st.dip:x.s=='ks'&&(st.dip!='ct'||wk(x))));
+ const g=KH.map(k=>[k,L.filter(x=>x.k==k.n)]).filter(a=>a[1].length);
+ return `${k?`<div class="hero">${k.p?pic(`img/${k.p}.jpg`,k.n).replace('loading="lazy"',''):''}<div class="w"><h1>Khách sạn, resort ${E(k.n)}</h1></div></div>`:''}<section class="w">${k?'':`<div class="hd"><div><h1>Quỹ phòng lễ và cuối tuần</h1><p>Giá mỗi phòng mỗi đêm của khách sạn, resort 5 sao ở 13 khu du lịch.</p></div></div>`}
+<div class="bar" style="grid-template-columns:minmax(0,340px)">${sel('qk','Điểm đến',[['','Tất cả điểm đến'],...KH.map(k=>[k.n,k.n])],st.khu)}</div>
+<div class="chips" role="group" aria-label="Dịp đi">${DIP.map(([a,b])=>`<button class="chip" data-dip="${E(a)}" aria-pressed="${st.dip==a}">${b}</button>`).join('')}</div>
+${g.map(([k,l])=>{const s=[...l].sort((a,b)=>a.lo-b.lo),p=s.filter(x=>x.ph),q=s.filter(x=>!x.ph);return `<div style="margin-top:34px">${st.khu?'':`<h2 style="margin-bottom:16px">${E(k.n)}</h2>`}${p.length?`<div class="pics" style="margin-bottom:20px">${p.map(card).join('')}</div>`:''}${q.length?`<div class="cols"><div class="list">${q.filter((_,i)=>i%2==0).map(row).join('')}</div><div class="list">${q.filter((_,i)=>i%2).map(row).join('')}</div></div>`:''}</div>`}).join('')||`<p class="empty">Khu này hiện chưa có quỹ phòng cho dịp bạn chọn. Bạn nhắn ANK để tìm phòng giúp nhé.</p><button class="btn o" data-ask="Tôi cần tìm phòng ở ${E(st.khu)}, dịp ${E(DIP.find(d=>d[0]==st.dip)[1])}.">Nhờ ANK tìm phòng</button>`}</section>`},
+'combo'(){const c=st.c,ds=Object.keys(TO).filter(b=>F.some(f=>f.b==b&&f.a=='Hà Nội'&&f.d2&&f.p));if(!ds.includes(c.b))c.b=ds[0];
+ const fs=F.filter(f=>f.b==c.b&&f.a=='Hà Nội'&&f.d2&&f.p);if(!fs.includes(c.f))c.f=(combos().find(r=>r.b==c.b)||{}).f||fs[0];
+ const f=c.f,n=Math.max(1,dem(f)),hs=D.filter(x=>x.k==TO[c.b]&&x.s=='ks').sort((a,b)=>a.lo-b.lo);if(!hs.includes(c.x)){c.x=(combos().find(r=>r.b==c.b)||{}).x||hs[0];c.r=null}
+ const os=opts(c.x,f.d1).sort((a,b)=>b.w-a.w),b0=best(c.x,f.d1)||os[0];const key=o=>[o.ti,o.ci,o.ri].join('-');let o=os.find(o=>key(o)==c.r);if(!o){o=b0;c.r=key(o)}
+ const pers=[...new Map(os.map(q=>[q.ti+'-'+q.ci,q])).values()],cur=o.ti+'-'+o.ci;c.kh??=2;c.ph??=1;
+ const ve=f.p*c.kh,ks=o.p*n*c.ph,t=ve+ks;c.msg=`Combo Hà Nội – ${c.b} ${n+1}N${n}Đ\nBay: ${dd(f.d1)} ${f.t1} (${f.f1}), về ${dd(f.d2)} ${f.t2} (${f.f2}), ${f.air}\nKhách sạn: ${c.x.n}\nHạng phòng: ${o.r}, ${c.ph} phòng\nSố khách: ${c.kh} người lớn\nTạm tính trên web: ${V(t)} (${V(Math.round(t/c.kh))}/khách)`;
+ return c4v()+`<section class="w"><div class="hd"><div><h2>Tự ghép combo với khách sạn 5 sao</h2><p>Chọn chuyến bay khứ hồi từ Hà Nội và khách sạn, web tính ngay chi phí cho mỗi khách.</p></div></div>
+<div class="combo"><div class="box form"><div class="f chips" role="group" aria-label="Điểm đến" style="margin:0">${ds.map(b=>`<button class="chip" data-to="${E(b)}" aria-pressed="${b==c.b}">${E(b)}</button>`).join('')}</div>
+<div class="f">${sel('cf','Chuyến bay',fs.map(q=>[F.indexOf(q),`${dd(q.d1).slice(0,5)} đến ${dd(q.d2)}, ${q.t1||''} ${q.air}, ${V(q.p)}`]),F.indexOf(f))}</div>
+<div class="f">${sel('cx','Khách sạn, resort',hs.map(x=>[x.id,`${x.n}, từ ${V(x.lo)}/đêm`]),c.x.id)}</div>
+<div class="f">${sel('cp','Giai đoạn giá phòng',pers.map(q=>[q.ti+'-'+q.ci,q.c]),cur)}</div>
+<div class="f">${sel('cr','Hạng phòng',os.filter(q=>q.ti+'-'+q.ci==cur).sort((a,b)=>a.p-b.p).map(q=>[key(q),`${q.r}, ${V(q.p)}/đêm`]),c.r)}</div>
+${sel('ck','Số người lớn',[1,2,3,4,5,6,8,10].map(i=>[i,i]),c.kh)}${sel('cn','Số phòng',[1,2,3,4,5].map(i=>[i,i]),c.ph)}</div>
+<div class="box sum">${c.x.ph?`<img src="${E(c.x.ph[0])}" alt="${E(c.x.n)}" style="border-radius:10px;aspect-ratio:16/9;object-fit:cover;width:100%">`:''}<h3>${E(c.x.n)}</h3><p class="s">${n+1} ngày ${n} đêm, ${dd(f.d1)} đến ${dd(f.d2)}</p>
+<div><p class="s">Tạm tính mỗi khách</p><p class="tot">${V(Math.round(t/c.kh))}</p></div><dl><dt>Vé khứ hồi, ${c.kh} khách</dt><dd>${V(ve)}</dd><dt>${c.ph} phòng, ${n} đêm</dt><dd>${V(ks)}</dd><dt><b>Tổng cộng</b></dt><dd><b>${V(t)}</b></dd></dl>
+<p class="note">${o.f<1?'Bảng giá phòng này không ghi rõ ngày bạn bay, ANK sẽ báo lại giá đúng ngày.':'Đêm cuối tuần và ngày lễ có thể khác giá, ANK xác nhận trước khi bạn chuyển khoản.'}</p><button class="btn o" id="cg">Gửi yêu cầu combo này</button><a href="#ks-${c.x.id}" class="back">Xem chi tiết khách sạn</a></div></div></section>
+<section class="w"><div class="hd"><h2>Gợi ý theo điểm đến</h2></div><div class="pics">${combos().map(cbc).join('')}</div></section>`},
+'tour'(){const V3=['Nha Trang','Đà Lạt','Nha Trang – Đà Lạt','Ninh Thuận – Mũi Né','Quy Nhơn – Phú Yên'],t=st.tour;
+ const L=T.tour.filter(x=>(!st.tv||x.v==st.tv)&&(!st.td||x.d==st.td)).sort((a,b)=>a.p[0]-b.p[0]);
+ const form=formT('Ví dụ: Hà Giang, Đà Nẵng – Hội An','kyco','Bãi Kỳ Co, Quy Nhơn');
+ const b=t=='Tour 1 ngày'?`<p class="note" style="margin-bottom:8px">${VAT} Trẻ em cao 1m đến 1m3 tính giá trẻ em. Dịp lễ, Tết ANK báo giá riêng.</p>${['Nha Trang','Đà Lạt'].map(v=>`<h2 style="margin:30px 0 8px">Từ ${v}</h2><div class="list">${T.ngay.map((x,i)=>x.v!=v?'':`<div class="day"><div><h3>${E(x.n)}</h3>${x.g?`<p class="s">${E(x.g)}</p>`:''}</div><p><span class="s">Người lớn</span><br><span class="pr">${V(x.p)}</span></p><p><span class="s">Trẻ em</span><br><span class="pr">${V(x.c)}</span></p><button class="btn g" data-day="${i}">Đặt</button></div>`).join('')}</div>`).join('')}`
+ :`<div class="bar" style="grid-template-columns:repeat(2,minmax(0,300px))">${sel('tv','Tuyến tour',[['','Tất cả tuyến'],...V3.map(v=>[v,v])],st.tv)}${sel('td','Số ngày',[['','Tất cả'],...[2,3,4,5,6].map(n=>[n,n+' ngày'])],st.td)}</div><p class="note" style="margin-bottom:22px">${VAT} Chưa có vé máy bay. Dịp lễ, Tết ANK báo giá riêng.</p>
+ ${L.length?`<div class="pics">${L.slice(0,st.tn).map(tcard).join('')}</div>`:'<p class="empty">Chưa có tour nào khớp. Bạn đổi số ngày hoặc nhờ ANK báo tour bên dưới.</p>'}${L.length>st.tn?`<p style="margin-top:24px"><button class="btn g" id="tm">Xem thêm ${L.length-st.tn} tour</button></p>`:''}
+ <h2 style="margin:56px 0 18px">Muốn đi tuyến khác?</h2>${form}`;
+ return `<section class="w"><div class="hd"><div><h1>Tour ghép tại điểm đến</h1><p>Bạn tự đi máy bay, ANK đón tại sân bay. Có khách sạn, bữa ăn, vé tham quan và hướng dẫn viên.</p></div></div><div class="chips" role="group" aria-label="Loại tour">${['Tour ghép','Tour 1 ngày'].map(a=>`<button class="chip" data-tour="${a}" aria-pressed="${a==t}">${a}</button>`).join('')}</div>${b}</section>`}
+};
+const formT=(p,i,a)=>`<div class="combo"><div class="box form"><label class="f">Nơi muốn đi<input id="t1" placeholder="${p}"></label><label>Khởi hành từ<input id="t2" value="Hà Nội"></label><label>Ngày dự kiến<input id="t3" placeholder="Ví dụ: đầu tháng 3"></label><label>Số khách<input id="t4" inputmode="numeric" value="2"></label><label>Số ngày<input id="t5" placeholder="Ví dụ: 4 ngày 3 đêm"></label><button class="btn o f" id="tg">Nhờ ANK báo tour</button></div><img src="img/${i?'t-'+i:'q-148'}.jpg" alt="${a||'Khinh khí cầu ở Cappadocia, Thổ Nhĩ Kỳ'}" loading="lazy" style="border-radius:14px;width:100%;height:100%;max-height:430px;object-fit:cover"></div>`;
+const tetPick=()=>{const s=new Set;return D.filter(x=>x.s=='tet'&&x.d=='Tết Nguyên đán 2027'&&x.ph&&!s.has(x.ph[0])&&s.add(x.ph[0])).slice(0,4)};
+const goodF=()=>Object.keys(TO).map(b=>F.filter(f=>f.b==b&&f.a=='Hà Nội'&&f.p&&f.d2).sort((a,b)=>a.p-b.p)[0]).filter(Boolean).slice(0,5);
+
+const nm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/\b(resort|hotel|spa|villas?|beach|khach san|the|by|managed|accor)\b|[^a-z0-9]/g,'');
+const tit=(t,n)=>t&&!(a=>a.includes(nm(n))||nm(n).includes(a))(nm(t));
+const pick={};
+function hotel(id){const x=D.find(x=>x.id==id);if(!x)return `<section class="w"><p class="empty">Không tìm thấy khách sạn này.</p><a href="#quy-phong">Xem tất cả khách sạn</a></section>`;
+ const k=KH.find(k=>k.n==x.k),gs=[];x.tb.forEach((t,i)=>{const key=t.c.join('|'),g=gs.find(g=>g.key==key);const p={t:t.t,r:t.r};g?g.p.push(p):gs.push({key,c:t.c,p:[p]})});const p=pick[id]??={};
+ const inf=[['g','Giá đã bao gồm'],['l','Ngày lễ, Tết'],['e','Trẻ em'],['p','Phụ thu và điều kiện']].filter(a=>x.i[a[0]]),ph=x.ph||[];
+ return `<section class="w" style="padding-top:12px"><a class="back" href="#khu-${k.s}">Tất cả khách sạn ${E(x.k)}</a><div class="hd" style="margin-top:6px"><div><h1>${E(x.n)}</h1><p>${E(x.d||x.ad||x.k)}</p></div><p>Từ <span class="pr" style="font-size:26px">${V(x.lo)}</span> <span class="s">/phòng/đêm</span></p></div>
+${ph.length?`<div class="gal ${ph.length<3?'one':''}">${pic(ph[0],x.n)}${ph.length>2?`<div class="st">${ph.slice(1,3).map(a=>pic(a,x.n)).join('')}</div>`:''}</div>`:''}
+<div class="hot"><div><h2 style="margin-bottom:16px">Giá các hạng phòng</h2>${gs.map((g,i)=>{const s=Math.min(p[i]||0,g.c.length-1);return `<div class="rate">${g.c.length>1?`<p class="s" style="margin-bottom:8px">Chọn giai đoạn để xem giá</p><div class="chips per">${g.c.map((c,j)=>`<button class="chip" data-g="${i}" data-j="${j}" aria-pressed="${j==s}">${E(c)}</button>`).join('')}</div>`:g.c[0]?`<p class="s" style="margin-bottom:8px">${E(g.c[0])}</p>`:''}
+${g.p.map(t=>`${tit(t.t,x.n)&&(gs.length>1||g.p.length>1||/\d|gói|giai đoạn/i.test(t.t))?`<h3 style="margin-top:18px">${E(t.t)}</h3>`:''}<div class="list">${t.r.map(r=>`<div class="room"><div class="n">${E(r[0])}</div>${r[1][s]?`<span class="pr">${V(r[1][s])}</span>`:'<span class="s">Liên hệ</span>'}<button class="btn g" data-room="${E(r[0])}" data-c="${E([t.t,g.c[s]].filter(Boolean).join(', '))}" data-p="${r[1][s]||''}">Đặt</button></div>`).join('')}</div>`).join('')}</div>`}).join('')}</div>
+<aside style="display:grid;gap:14px"><p class="note">${x.y?'Bảng giá áp dụng cho kỳ lưu trú trong năm 2026. Giá năm 2027 ANK báo theo ngày bạn đi.':'Giá mỗi phòng mỗi đêm. ANK kiểm tra phòng trống và xác nhận giá theo đúng ngày bạn đi.'}</p>${inf.map(([a,b],i)=>`<details${i?'':' open'}><summary>${b}</summary><ul>${x.i[a].split('\n').map(l=>l.replace(/^[•▪➢➔\-*\s]+/,'').replace(/^▪\s*/,'')).filter(Boolean).map(l=>`<li>${E(l)}</li>`).join('')}</ul></details>`).join('')}<button class="btn o" data-ask="Tôi muốn hỏi phòng ${E(x.n)}.">Hỏi phòng khách sạn này</button></aside></div></section>`}
+
+const RT=()=>location.hash.slice(1)||'trang-chu';
+function draw(top){const h=RT();let v;if(h.startsWith('khu-')){const k=KH.find(k=>k.s==h.slice(4));st.khu=k?k.n:'';v='quy-phong'}else v=h;
+ M.innerHTML=h.startsWith('ks-')?hotel(h.slice(3)):/^tour-(hn|qt)-/.test(h)?tourn(h):h.startsWith('tour-')?tour(h):(views[v]||views['trang-chu'])();
+ document.querySelectorAll('nav a').forEach(a=>a.hash=='#'+(h.startsWith('ks-')?'quy-phong':/^tour-qt-/.test(h)?'nuoc-ngoai':h.startsWith('tour')?'trong-nuoc':v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(top)scrollTo(0,0)}
+const redraw=()=>{const id=document.activeElement?.id;draw();if(id)$('#'+CSS.escape(id))?.focus()};
+const go=h=>{if(location.hash=='#'+h)draw(1);else location.hash=h};
+function ask(t){$('#ft').value='Chào ANK Group,\n'+t+'\nNhờ ANK kiểm tra và báo giá giúp.';$('#st').textContent='Bấm sao chép, mở Zalo rồi dán vào khung chat. ANK sẽ kiểm tra chỗ và báo giá chính xác.';$('#dl').showModal()}
+addEventListener('hashchange',()=>{if(RT()=='quy-phong')st.khu=st.keep?st.khu:'';st.keep=0;draw(1)});
+$('#ask').onclick=()=>ask('Tôi muốn đặt:');
+$('#dl').onclick=e=>{if(e.target.id=='dl')e.target.close()};
+$('#cp').onclick=async()=>{const n=$('#fn').value.trim(),p=$('#fp').value.trim(),t=$('#ft').value+(n?'\nTên: '+n:'')+(p?'\nSĐT: '+p:'');try{await navigator.clipboard.writeText(t);$('#st').textContent='Đã sao chép. Giờ mở Zalo và dán vào khung chat.'}catch{$('#ft').value=t;$('#ft').select();$('#st').textContent='Nội dung đã được bôi đen, bạn giữ để sao chép rồi dán vào Zalo.'}};
+M.addEventListener('click',e=>{const b=e.target.closest('button,a');if(!b)return;const d=b.dataset;
+ if(d.fl!=null){const f=F[d.fl];ask(`Tôi muốn giữ vé ${f.a} – ${f.b}\nĐi: ${dd(f.d1)} ${f.t1} ${f.f1}${f.d2?`\nVề: ${dd(f.d2)} ${f.t2} ${f.f2}`:''}\nHãng: ${f.air}${f.p?`\nGiá trên web: ${V(f.p)}/khách`:''}\nSố khách: `)}
+ else if(d.c4){const[i,j]=d.c4.split('-'),h=C4[i],o=h.fs[j],f=o.f;ask(`Tôi muốn đặt combo ${f.a} – ${h.b} ${o.n+1}N${o.n}Đ\nKhách sạn: ${h.h} (${h.s} sao)\nBay: ${dd(f.d1)} ${f.t1} (${f.f1}), về ${dd(f.d2)} ${f.t2} (${f.f2}), ${f.air}\nGiá trên web: ${V(o.p)}/khách, 2 người lớn một phòng\nSố người lớn:\nSố trẻ em (tuổi):`)}
+ else if(d.b4!=null){st.c4=d.b4;draw()}
+ else if(d.sl){sli(+d.sl);clearInterval(tmr)}
+ else if(d.rv){st.nv=d.rv;st.nm=st.nd=''}
+ else if(d.hv){st.a='Hà Nội';st.b=d.hv;st.m='';st.o='p';if(RT()=='ve-may-bay'){e.preventDefault();draw();$('#lb').scrollIntoView()}}
+ else if(d.nd!=null){const x=N.find(x=>x.id==RT()),k=x.k[d.nd];ask(`Tôi muốn ${k?'đặt':'hỏi'} tour ${x.n}, ${x.d} ngày ${x.e} đêm${x.hk?', '+x.hk:''}${k?`\nKhởi hành: ${thu(k[0])}\nGiá trên web: ${V(k[1])}/người lớn`:'\nNgày muốn đi:'}\nSố người lớn:\nSố trẻ em (tuổi):`)}
+ else if(b.id=='nmo'){st.nn+=12;draw()}
+ else if(d.h4){st.cs='';st.c4=d.h4;st.c4m=''}
+ else if(d.ask)ask(d.ask);
+ else if(d.dip){st.dip=d.dip;if(RT()=='trang-chu'){st.khu='';go('quy-phong')}else draw()}
+ else if(d.cb){const r=combos().find(r=>r.b==d.cb);Object.assign(st.c,{b:r.b,f:r.f,x:r.x,r:[r.o.ti,r.o.ci,r.o.ri].join('-')});if(RT()=='combo'){e.preventDefault();draw(1)}}
+ else if(d.to){st.c.b=d.to;draw()}
+ else if(d.tour){st.tour=d.tour;draw()}
+ else if(d.g!=null){pick[RT().slice(3)][d.g]=+d.j;draw()}
+ else if(d.room!=null){const x=D.find(x=>'ks-'+x.id==RT());ask(`Tôi muốn đặt phòng ${x.n}${x.d?' ('+x.d+')':''}\nHạng phòng: ${d.room}${d.c?'\nGiai đoạn: '+d.c:''}${d.p?'\nGiá trên web: '+V(+d.p)+'/phòng/đêm':''}\nNgày nhận phòng:\nSố đêm:\nSố khách:`)}
+ else if(d.sao){st.sao=+d.sao;const o=[...M.querySelectorAll('details')].map(a=>a.open);draw();M.querySelectorAll('details').forEach((a,i)=>a.open=o[i])}
+ else if(d.dt){const x=T.tour.find(x=>x.id==RT());ask(`Tôi muốn đặt tour ${x.n}, ${ND(x)}\nKhách sạn: ${st.sao+3} sao\nGiá trên web: ${V(x.p[st.sao])}/khách, chưa gồm VAT 8%\nNgày khởi hành:\nSố người lớn:\nSố trẻ em (tuổi):`)}
+ else if(d.day!=null){const x=T.ngay[d.day];ask(`Tôi muốn đặt tour 1 ngày: ${x.n} (từ ${x.v})\nGiá trên web: người lớn ${V(x.p)}, trẻ em ${V(x.c)}, chưa gồm VAT 8%\nNgày đi:\nSố người lớn:\nSố trẻ em:`)}
+ else if(b.id=='tm'){st.tn+=12;draw()}
+ else if(b.id=='mo'){st.n+=30;draw()}
+ else if(b.id=='cg')ask(st.c.msg);
+ else if(b.id=='hg'){st.khu=$('#hk').value;st.dip=$('#hd').value;const k=KH.find(k=>k.n==st.khu);go(k?'khu-'+k.s:'quy-phong')}
+ else if(b.id=='tg')ask(`Tôi cần tour ${RT()=='nuoc-ngoai'?'nước ngoài':'trong nước'}\nNơi đi: ${$('#t1').value}\nKhởi hành từ: ${$('#t2').value}\nNgày dự kiến: ${$('#t3').value}\nSố khách: ${$('#t4').value}\nSố ngày: ${$('#t5').value}`)});
+M.addEventListener('change',e=>{const v=e.target.value,c=st.c;switch(e.target.id){
+ case'fa':st.a=v;st.n=20;break;case'fb':st.b=v;st.n=20;break;case'fm':st.m=v;st.n=20;break;case'fo':st.o=v;break;
+ case'tv':st.tv=v;st.tn=12;break;case'td':st.td=v;st.tn=12;break;
+ case'qk':{const k=KH.find(k=>k.n==v);go(k?'khu-'+k.s:'quy-phong');return}
+ case'm4':st.c4m=v;break;case's4':st.cs=v;break;case'nv':st.nv=v;st.nn=12;break;case'nm':st.nm=v;st.nn=12;break;case'nd':st.nd=v;st.nn=12;break;case'no':st.no=v;break;
+ case'cf':c.f=F[v];c.r=null;break;case'cx':c.x=D.find(x=>x.id==v);c.r=null;break;case'cp':c.r=v+'-'+[...c.x.tb[+v.split('-')[0]].r.keys()].filter(i=>c.x.tb[+v.split('-')[0]].r[i][1][+v.split('-')[1]]).sort((a,b)=>c.x.tb[+v.split('-')[0]].r[a][1][+v.split('-')[1]]-c.x.tb[+v.split('-')[0]].r[b][1][+v.split('-')[1]])[0];break;
+ case'cr':c.r=v;break;case'ck':c.kh=+v;c.ph=Math.max(c.ph,Math.ceil(c.kh/3));break;case'cn':c.ph=+v;break;default:return}redraw()});
+const sli=i=>{st.sl=i;const s=$('#sl');if(!s)return;[...s.children].forEach((a,j)=>a.classList.toggle('on',j==i));s.querySelectorAll('.dots button').forEach((b,j)=>j==i?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));s.lastElementChild.classList.remove('on')};
+const tmr=matchMedia('(prefers-reduced-motion:reduce)').matches?0:setInterval(()=>{const s=$('#sl');if(s&&!s.matches(':hover,:focus-within')&&!document.hidden)sli((st.sl+1)%4)},6500);
+Promise.all(['data.json','flights.json','tours.json','combo4.json','tourhn.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([a,b,c,q,t])=>{T=c;const n=new Date(Date.now()+252e5).toISOString().slice(0,10),n3=new Date(Date.now()+252e5+2*864e5).toISOString().slice(0,10);N=t.map(x=>({...x,k:x.k.filter(k=>k[0]>(x.t=='qt'?n3:n))})).filter(x=>x.k.length);D=a.map(x=>loc(x,n));F=b.filter(f=>f.d1>n);C4=q.map(h=>({...h,fs:h.fs.map(([i,n,ks,p])=>({f:b[i],n,ks,p})).filter(o=>o.f.d1>n)})).filter(h=>h.fs.length);draw()}).catch(()=>{M.innerHTML='<p class="w empty">Chưa tải được bảng giá. Bạn tải lại trang hoặc nhắn Zalo 0868.930.396.</p>'});
+}
+</script>
+</body>
+</html>
